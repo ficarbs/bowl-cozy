@@ -1,0 +1,387 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  color-scheme: only light;
+  --cream: #f8f1e3;
+  --pine: #29483d;
+  --berry: #963d40;
+  --line: #e2dece;
+  color: var(--pine);
+  background: var(--cream);
+  font:
+    17px/1.65 "Avenir Next",
+    system-ui,
+    sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--cream);
+  color: var(--pine);
+  min-height: 100vh;
+}
+body,
+figure,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+header,
+main {
+  width: min(1100px, 89%);
+  margin: auto;
+}
+header,
+.brand,
+.actions,
+button,
+a {
+  display: flex;
+  align-items: center;
+}
+header {
+  justify-content: space-between;
+  padding: 19px 0;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  gap: 10px;
+  font:
+    italic 23px Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+.brand svg {
+  width: 29px;
+}
+button,
+a {
+  gap: 9px;
+  justify-content: center;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: 600 15px/1.4 system-ui;
+  text-decoration: none;
+  padding: 10px 0;
+  min-height: 44px;
+}
+button:hover,
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+:focus-visible {
+  outline: 3px solid #9e6233;
+  outline-offset: 4px;
+}
+#lang {
+  border: 1px solid #c9cebe;
+  border-radius: 30px;
+  padding: 8px 19px;
+  font-size: 14px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 47% 53%;
+  align-items: center;
+  padding: 54px 2% 56px;
+}
+.small {
+  font: 700 12px/1.5 system-ui;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: var(--berry);
+}
+h1,
+h2,
+h3 {
+  font:
+    normal 1em/1.05 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(62px, 7.6vw, 98px);
+  line-height: 0.98;
+  margin: 18px 0 22px;
+}
+:lang(es) h1 {
+  font-size: clamp(48px, 6.4vw, 82px);
+}
+em {
+  color: var(--berry);
+}
+p,
+aside {
+  color: #45564d;
+  text-wrap: pretty;
+}
+.hero p {
+  max-width: 385px;
+  font-size: 18px;
+}
+.actions {
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.primary {
+  background: var(--pine);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 40px;
+  gap: 18px;
+}
+.primary:hover {
+  background: #385e50;
+  text-decoration: none;
+}
+#note svg {
+  color: var(--berry);
+}
+figure {
+  position: relative;
+  text-align: center;
+}
+figure svg {
+  display: block;
+  width: 94%;
+  margin: auto;
+}
+#flip {
+  margin: 0 auto;
+  color: var(--berry);
+  font: italic 19px Georgia;
+}
+#flip span:first-child {
+  font: 23px system-ui;
+}
+.front {
+  fill: url(#red);
+}
+.back,
+.reverse .front {
+  fill: url(#green);
+}
+.reverse .back {
+  fill: url(#red);
+}
+.steam {
+  animation: drift 3s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  to {
+    transform: translate(5px, -9px);
+    opacity: 0.52;
+  }
+}
+#guide {
+  text-align: center;
+  padding: 48px 0 60px;
+  border-top: 1px solid var(--line);
+}
+h2 {
+  font-size: clamp(39px, 4vw, 54px);
+  margin: 10px 0 35px;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(20px, 3vw, 40px);
+  text-align: left;
+}
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #54381c0c;
+}
+h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(25px, 2.4vw, 32px);
+  margin: 23px 0 12px;
+}
+h3 i {
+  font: italic 20px Georgia;
+  color: var(--berry);
+  background: #f5e7dd;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+aside {
+  background: #ecf0e6;
+  border-radius: 18px;
+  margin: 42px auto 0;
+  padding: 24px 6%;
+  font-size: 16px;
+  max-width: 860px;
+}
+aside b {
+  display: block;
+  font: normal 24px Georgia;
+  color: var(--pine);
+  margin-bottom: 7px;
+}
+footer,
+dialog {
+  text-align: center;
+}
+footer {
+  border-top: 1px solid var(--line);
+  background: var(--cream);
+  color: var(--pine);
+  padding: 48px 22px;
+}
+footer p {
+  color: #45564d;
+  margin-top: 8px;
+}
+footer strong,
+dialog strong {
+  font: italic 32px Georgia;
+}
+dialog {
+  background: var(--cream);
+  color: inherit;
+  width: min(460px, 92%);
+  border: 0;
+  border-radius: 22px;
+  padding: 50px 32px;
+  outline: 1px dashed #cab391;
+  outline-offset: -10px;
+}
+dialog::backdrop {
+  background: #182b24a6;
+  backdrop-filter: blur(4px);
+}
+dialog button {
+  position: absolute;
+  right: 16px;
+  top: 10px;
+  width: 44px;
+  font-size: 26px;
+}
+dialog p {
+  margin: 18px auto;
+}
+dialog h2 {
+  margin-bottom: 18px;
+}
+@media (max-width: 850px) {
+  .hero {
+    text-align: center;
+    grid-template-columns: 1fr;
+    padding: 36px 0 26px;
+  }
+  .hero p {
+    margin: auto;
+    font-size: 17px;
+  }
+  .actions {
+    justify-content: center;
+    gap: 18px;
+    margin-top: 19px;
+  }
+  figure {
+    width: min(98%, 405px);
+    margin: 22px auto 0;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+    max-width: 460px;
+    margin: auto;
+    gap: 36px;
+  }
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 29px;
+  }
+  h1 {
+    font-size: clamp(55px, 15vw, 78px);
+    margin: 12px 0 16px;
+  }
+  :lang(es) h1 {
+    font-size: clamp(41px, 12.8vw, 66px);
+  }
+  #guide {
+    padding: 34px 0 40px;
+  }
+  h2 {
+    margin-bottom: 25px;
+  }
+  header {
+    padding: 12px 0;
+  }
+  .brand {
+    font-size: 19px;
+    gap: 6px;
+  }
+  .brand svg {
+    width: 24px;
+  }
+  #lang {
+    padding: 6px 13px;
+    font-size: 13px;
+  }
+  .primary {
+    padding: 13px 18px;
+    gap: 12px;
+  }
+  aside {
+    margin-top: 30px;
+    text-align: left;
+  }
+}
+@media (max-width: 390px) {
+  .actions {
+    gap: 12px;
+  }
+  button,
+  a {
+    font-size: 14px;
+  }
+  .primary {
+    padding: 12px 14px;
+  }
+  .small {
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .steam {
+    animation: none;
+  }
+}
+@media (min-width: 851px) {
+  .steps {
+    grid-template-columns: repeat(6, 1fr);
+    row-gap: 48px;
+  }
+  article {
+    grid-column: span 2;
+  }
+  article:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+}
+#guide aside {
+  margin: 0 auto 32px;
+}
+#art .texture {
+  mix-blend-mode: multiply;
+}
