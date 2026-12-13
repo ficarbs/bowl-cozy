@@ -154,12 +154,15 @@ figure svg {
   margin: auto;
 }
 #flip {
-  margin: 0 auto;
+  display: block;
+  width: 100%;
+  padding: 0;
   color: var(--berry);
   font: italic 19px Georgia;
 }
-#flip span:first-child {
-  font: 23px system-ui;
+#flip-hint {
+  display: block;
+  line-height: 44px;
 }
 .front {
   fill: url(#red);

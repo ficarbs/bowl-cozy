@@ -60,211 +60,227 @@
           </div>
         </div>
         <figure>
-          <svg
-            id="art"
-            viewBox="0 0 570 415"
-            role="img"
-            aria-label="Steaming tomato soup in a reversible quilted bowl cozy"
-            data-alt="Sopa de tomate en un portatazón reversible"
+          <button
+            id="flip"
+            type="button"
+            aria-pressed="false"
+            aria-labelledby="flip-hint"
+            aria-describedby="art"
           >
-            <defs>
-              <path
-                id="star"
-                fill="#ce8b31"
-                d="M0-19Q2-2 14 0Q2 2 0 19Q-2 2-14 0Q-2-2 0-19"
-              />
-              <g
-                id="flake"
-                stroke="#fff1ce"
-                stroke-width="2"
-                stroke-linecap="round"
-              >
-                <path id="ray" d="M0-14V14M-4-10L0-6 4-10M-4 10L0 6 4 10" />
-                <use href="#ray" transform="rotate(60)" />
-                <use href="#ray" transform="rotate(120)" />
-              </g>
-              <pattern
-                id="red"
-                width="60"
-                height="60"
-                patternUnits="userSpaceOnUse"
-                patternTransform="rotate(-8)"
-              >
-                <rect width="60" height="60" fill="#9d3738" />
-                <use href="#flake" x="15" y="15" />
-                <use href="#flake" x="45" y="45" />
-                <path
-                  stroke="#ef9671"
-                  stroke-width="3"
-                  d="M12 42l6 6m0-6-6 6M42 12l6 6m0-6-6 6"
-                />
-              </pattern>
-              <pattern
-                id="green"
-                width="32"
-                height="32"
-                patternUnits="userSpaceOnUse"
-                patternTransform="rotate(25)"
-              >
-                <rect width="32" height="32" fill="#637256" />
-                <path
-                  stroke="#fff4ce"
-                  opacity=".45"
-                  stroke-width="15"
-                  d="M8 0v32M0 8h32"
-                />
-                <path stroke="#fce3ae" stroke-width="1" d="M24 0v32M0 24h32" />
-              </pattern>
-              <g id="sprig">
-                <path stroke="#486640" stroke-width="3" d="M0 0Q23-35 64-49" />
-                <path
-                  fill="#38604a"
-                  d="M8-10Q-4-44 6-60Q24-36 8-10M21-24Q19-60 35-73Q41-48 21-24M34-33Q50-65 87-58Q70-37 34-33M21-24Q44-38 73-22Q52-10 21-24M7-10Q41-18 54 2Q30 8 7-10"
-                />
-                <g fill="#ba3934">
-                  <circle r="8" />
-                  <circle r="7" cx="-12" cy="-10" />
-                  <circle r="7" cx="14" cy="4" />
-                </g>
-              </g>
-              <linearGradient id="shade">
-                <stop stop-color="#532014" stop-opacity=".28" />
-                <stop offset=".45" stop-color="#ffe6bc" stop-opacity=".09" />
-                <stop offset="1" stop-color="#41100d" stop-opacity=".34" />
-              </linearGradient>
-              <path
-                id="cloth"
-                d="M40 191Q33 171 60 183Q193 255 266 232Q285 224 304 233Q398 251 514 181Q541 169 530 199L453 337Q443 351 425 354Q288 405 148 355Q128 351 118 335Z"
-              />
-              <filter id="paper">
-                <feTurbulence
-                  baseFrequency=".55"
-                  numOctaves="3"
-                  stitchTiles="stitch"
-                />
-              </filter>
-            </defs>
-            <ellipse
-              cx="288"
-              cy="371"
-              rx="192"
-              ry="20"
-              fill="#dec69f"
-              opacity=".5"
-            />
-            <use
-              href="#sprig"
-              transform="translate(104 157) scale(-.9 .9) rotate(14)"
-            />
-            <use href="#sprig" transform="translate(463 153) rotate(-9)" />
-            <use href="#star" x="145" y="64" />
-            <use href="#star" x="437" y="48" />
-            <use href="#star" x="519" y="291" />
-            <use href="#star" x="70" y="317" />
-            <path
-              class="back"
-              stroke="#254334"
-              stroke-width="3"
-              d="M41 189L217 105Q283 62 356 106L530 186L404 323H131Z"
-            />
-            <path
-              fill="#f7dfb6"
-              stroke="#764128"
-              stroke-width="3"
-              d="M95 161Q118 345 284 342Q456 332 475 161Z"
-            />
-            <path
-              fill="none"
-              stroke="#c57846"
-              stroke-width="5"
-              d="M105 189C153 249 420 249 465 189"
-            />
-            <ellipse
-              cx="285"
-              cy="159"
-              rx="192"
-              ry="59"
-              fill="#fffae9"
-              stroke="#794832"
-              stroke-width="3"
-            />
-            <ellipse cx="285" cy="159" rx="177" ry="47" fill="#c68350" />
-            <ellipse cx="285" cy="165" rx="174" ry="41" fill="#cb643f" />
-            <path
-              d="M175 155C242 121 434 153 370 176S166 173 247 157Q275 150 307 159"
-              fill="none"
-              stroke="#ffda91"
-              stroke-width="7"
-              stroke-linecap="round"
-            />
-            <path
-              fill="#3f6838"
-              d="M285 166Q240 172 236 144Q276 141 285 166Q292 134 333 142Q323 170 285 166"
-            />
-            <g stroke="#93371f" stroke-width="5" stroke-linecap="round">
-              <path
-                d="M149 170l5 1m39 8h3m153-40h4m43 23h6m-90 24h3m-95-45h3"
-              />
-            </g>
-            <g
-              fill="none"
-              stroke="#bf996f"
-              stroke-linecap="round"
-              stroke-width="7"
-              class="steam"
+            <svg
+              id="art"
+              viewBox="0 0 570 415"
+              role="img"
+              aria-label="Steaming tomato soup in a reversible quilted bowl cozy"
+              data-alt="Sopa de tomate en un portatazón reversible"
             >
+              <defs>
+                <path
+                  id="star"
+                  fill="#ce8b31"
+                  d="M0-19Q2-2 14 0Q2 2 0 19Q-2 2-14 0Q-2-2 0-19"
+                />
+                <g
+                  id="flake"
+                  stroke="#fff1ce"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path id="ray" d="M0-14V14M-4-10L0-6 4-10M-4 10L0 6 4 10" />
+                  <use href="#ray" transform="rotate(60)" />
+                  <use href="#ray" transform="rotate(120)" />
+                </g>
+                <pattern
+                  id="red"
+                  width="60"
+                  height="60"
+                  patternUnits="userSpaceOnUse"
+                  patternTransform="rotate(-8)"
+                >
+                  <rect width="60" height="60" fill="#9d3738" />
+                  <use href="#flake" x="15" y="15" />
+                  <use href="#flake" x="45" y="45" />
+                  <path
+                    stroke="#ef9671"
+                    stroke-width="3"
+                    d="M12 42l6 6m0-6-6 6M42 12l6 6m0-6-6 6"
+                  />
+                </pattern>
+                <pattern
+                  id="green"
+                  width="32"
+                  height="32"
+                  patternUnits="userSpaceOnUse"
+                  patternTransform="rotate(25)"
+                >
+                  <rect width="32" height="32" fill="#637256" />
+                  <path
+                    stroke="#fff4ce"
+                    opacity=".45"
+                    stroke-width="15"
+                    d="M8 0v32M0 8h32"
+                  />
+                  <path
+                    stroke="#fce3ae"
+                    stroke-width="1"
+                    d="M24 0v32M0 24h32"
+                  />
+                </pattern>
+                <g id="sprig">
+                  <path
+                    stroke="#486640"
+                    stroke-width="3"
+                    d="M0 0Q23-35 64-49"
+                  />
+                  <path
+                    fill="#38604a"
+                    d="M8-10Q-4-44 6-60Q24-36 8-10M21-24Q19-60 35-73Q41-48 21-24M34-33Q50-65 87-58Q70-37 34-33M21-24Q44-38 73-22Q52-10 21-24M7-10Q41-18 54 2Q30 8 7-10"
+                  />
+                  <g fill="#ba3934">
+                    <circle r="8" />
+                    <circle r="7" cx="-12" cy="-10" />
+                    <circle r="7" cx="14" cy="4" />
+                  </g>
+                </g>
+                <linearGradient id="shade">
+                  <stop stop-color="#532014" stop-opacity=".28" />
+                  <stop offset=".45" stop-color="#ffe6bc" stop-opacity=".09" />
+                  <stop offset="1" stop-color="#41100d" stop-opacity=".34" />
+                </linearGradient>
+                <path
+                  id="cloth"
+                  d="M40 191Q33 171 60 183Q193 255 266 232Q285 224 304 233Q398 251 514 181Q541 169 530 199L453 337Q443 351 425 354Q288 405 148 355Q128 351 118 335Z"
+                />
+                <filter id="paper">
+                  <feTurbulence
+                    baseFrequency=".55"
+                    numOctaves="3"
+                    stitchTiles="stitch"
+                  />
+                </filter>
+              </defs>
+              <ellipse
+                cx="288"
+                cy="371"
+                rx="192"
+                ry="20"
+                fill="#dec69f"
+                opacity=".5"
+              />
+              <use
+                href="#sprig"
+                transform="translate(104 157) scale(-.9 .9) rotate(14)"
+              />
+              <use href="#sprig" transform="translate(463 153) rotate(-9)" />
+              <use href="#star" x="145" y="64" />
+              <use href="#star" x="437" y="48" />
+              <use href="#star" x="519" y="291" />
+              <use href="#star" x="70" y="317" />
               <path
-                d="M224 100C248 74 200 71 226 41M286 100C316 67 252 57 287 18M345 100C373 72 324 64 348 41"
+                class="back"
+                stroke="#254334"
+                stroke-width="3"
+                d="M41 189L217 105Q283 62 356 106L530 186L404 323H131Z"
               />
-            </g>
-            <use
-              href="#cloth"
-              class="front"
-              stroke="#662e23"
-              stroke-width="4"
-            />
-            <use href="#cloth" fill="url(#shade)" />
-            <path
-              fill="none"
-              stroke="#ffdfb0"
-              stroke-width="2.2"
-              stroke-dasharray="6 5"
-              d="M51 190Q196 266 270 240Q286 234 304 241Q411 259 520 189L445 331Q291 410 127 331ZM128 331L185 237M445 331L389 238"
-            />
-            <g transform="translate(285 305) rotate(-4)">
-              <rect
-                x="-39"
-                y="-28"
-                width="78"
-                height="56"
-                fill="#fff2d3"
-                rx="5"
+              <path
+                fill="#f7dfb6"
+                stroke="#764128"
+                stroke-width="3"
+                d="M95 161Q118 345 284 342Q456 332 475 161Z"
               />
-              <rect
-                x="-34"
-                y="-23"
-                width="68"
-                height="46"
+              <path
                 fill="none"
-                stroke="#a4794d"
-                stroke-dasharray="4 3"
-                rx="4"
+                stroke="#c57846"
+                stroke-width="5"
+                d="M105 189C153 249 420 249 465 189"
+              />
+              <ellipse
+                cx="285"
+                cy="159"
+                rx="192"
+                ry="59"
+                fill="#fffae9"
+                stroke="#794832"
+                stroke-width="3"
+              />
+              <ellipse cx="285" cy="159" rx="177" ry="47" fill="#c68350" />
+              <ellipse cx="285" cy="165" rx="174" ry="41" fill="#cb643f" />
+              <path
+                d="M175 155C242 121 434 153 370 176S166 173 247 157Q275 150 307 159"
+                fill="none"
+                stroke="#ffda91"
+                stroke-width="7"
+                stroke-linecap="round"
               />
               <path
-                fill="#ad3033"
-                d="M0 15Q-26-3-13-12Q-5-16 0-7Q8-17 15-11Q24-3 0 15"
+                fill="#3f6838"
+                d="M285 166Q240 172 236 144Q276 141 285 166Q292 134 333 142Q323 170 285 166"
               />
-            </g>
-            <rect
-              width="100%"
-              height="100%"
-              opacity=".055"
-              filter="url(#paper)"
-              class="texture"
-            /></svg
-          ><button id="flip" aria-pressed="false">
-            <span aria-hidden="true">⟳</span
-            ><span data-es="Dale la vuelta">Flip the cozy</span>
+              <g stroke="#93371f" stroke-width="5" stroke-linecap="round">
+                <path
+                  d="M149 170l5 1m39 8h3m153-40h4m43 23h6m-90 24h3m-95-45h3"
+                />
+              </g>
+              <g
+                fill="none"
+                stroke="#bf996f"
+                stroke-linecap="round"
+                stroke-width="7"
+                class="steam"
+              >
+                <path
+                  d="M224 100C248 74 200 71 226 41M286 100C316 67 252 57 287 18M345 100C373 72 324 64 348 41"
+                />
+              </g>
+              <use
+                href="#cloth"
+                class="front"
+                stroke="#662e23"
+                stroke-width="4"
+              />
+              <use href="#cloth" fill="url(#shade)" />
+              <path
+                fill="none"
+                stroke="#ffdfb0"
+                stroke-width="2.2"
+                stroke-dasharray="6 5"
+                d="M51 190Q196 266 270 240Q286 234 304 241Q411 259 520 189L445 331Q291 410 127 331ZM128 331L185 237M445 331L389 238"
+              />
+              <g transform="translate(285 305) rotate(-4)">
+                <rect
+                  x="-39"
+                  y="-28"
+                  width="78"
+                  height="56"
+                  fill="#fff2d3"
+                  rx="5"
+                />
+                <rect
+                  x="-34"
+                  y="-23"
+                  width="68"
+                  height="46"
+                  fill="none"
+                  stroke="#a4794d"
+                  stroke-dasharray="4 3"
+                  rx="4"
+                />
+                <path
+                  fill="#ad3033"
+                  d="M0 15Q-26-3-13-12Q-5-16 0-7Q8-17 15-11Q24-3 0 15"
+                />
+              </g>
+              <rect
+                width="100%"
+                height="100%"
+                opacity=".055"
+                filter="url(#paper)"
+                class="texture"
+              />
+            </svg>
+            <span id="flip-hint" data-es="Tócame para darme la vuelta"
+              >Tap me to flip me</span
+            >
           </button>
         </figure>
       </section>
